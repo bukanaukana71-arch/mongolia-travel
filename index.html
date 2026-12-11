@@ -1,0 +1,363 @@
+
+
+<!DOCTYPE html>
+
+<html lang="mn">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mongolia Travel</title>
+
+<style>
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+
+body{margin:0;font-family:Arial,sans-serif;background:#f7f6f0;color:#20352b}
+
+header{background:#153f32;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+
+.logo{font-size:23px;font-weight:bold}
+
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
+
+.hero{min-height:550px;background:linear-gradient(#10291b55,#10291b99),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1500') center/cover;display:flex;align-items:center;padding:50px 8%;color:white}
+
+.hero h1{font-size:55px;max-width:650px;margin:10px 0}
+
+.hero p{font-size:18px}
+
+.btn{display:inline-block;background:#d5a75c;color:#172c22;padding:13px 25px;border-radius:30px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+
+section{padding:65px 7%}
+
+.heading{text-align:center;margin-bottom:35px}
+
+.heading h2{font-size:34px;margin-bottom:8px}
+
+.heading p{color:#69786e}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 5px 18px #0001}
+
+.card img{width:100%;height:220px;object-fit:cover}
+
+.card div{padding:18px}
+
+.card h3{margin:0 0 8px}
+
+.card p{color:#68766e;font-size:14px}
+
+.about{background:#e8eee4}
+
+.about p{max-width:750px;margin:auto;text-align:center;line-height:1.9}
+
+.packages{background:#173f32;color:white}
+
+.packages .heading p{color:#d4e1d8}
+
+.package{background:#ffffff12;border:1px solid #ffffff44;padding:25px;border-radius:15px}
+
+.package h3{font-size:22px}
+
+.package strong{color:#f0ca83;font-size:25px}
+
+form{max-width:600px;margin:auto;background:white;padding:25px;border-radius:15px}
+
+input,select,textarea{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #ccd5ce;border-radius:8px;font-size:15px}
+
+label{font-weight:bold;font-size:14px}
+
+form button{width:100%}
+
+footer{background:#102e25;color:white;text-align:center;padding:30px}
+
+@media(max-width:700px){
+
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end}
+
+nav a{font-size:12px;margin:4px}
+
+.hero h1{font-size:39px}
+
+.cards{grid-template-columns:1fr}
+
+section{padding:48px 5%}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🇲🇳 MONGOLIA TRAVEL</div>
+
+<nav>
+
+<a href="#home">Нүүр</a>
+
+<a href="#places">Аялал</a>
+
+<a href="#about">Бидний тухай</a>
+
+<a href="#booking">Захиалга</a>
+
+</nav>
+
+</header>
+
+<div class="hero" id="home">
+
+<div>
+
+<p>WELCOME TO MONGOLIA</p>
+
+<h1>Монгол орны гайхамшгийг нээцгээе</h1>
+
+<p>Тал нутаг, уул ус, түүх соёлоор дүүрэн аялал таныг хүлээж байна.</p>
+
+<a class="btn" href="#places">Аяллаа эхлүүлэх</a>
+
+</div>
+
+</div>
+
+<section id="places">
+
+<div class="heading">
+
+<h2>🏔️ Аяллын үзэсгэлэнт газрууд</h2>
+
+<p>Монгол орны хамгийн гайхалтай газруудтай танилцаарай.</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800" alt="Говь">
+
+<div><h3>Говийн элсэн манхан</h3>
+
+<p>Өмнөговь аймгийн үзэсгэлэнт байгаль, элсэн манхан.</p></div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" alt="Уулс">
+
+<div><h3>Алтай Таван Богд</h3>
+
+<p>Цаст оргил, мөсөн гол, гайхамшигт уулсын орон.</p></div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" alt="Нуур">
+
+<div><h3>Хөвсгөл нуур</h3>
+
+<p>Цэнгэг ус, ой мод, байгалийн үзэсгэлэнт тогтоц.</p></div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=800" alt="Байгаль">
+
+<div><h3>Тэрэлж</h3>
+
+<p>Улаанбаатар хотын ойролцоох аялал жуулчлалын бүс.</p></div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800" alt="Байгаль">
+
+<div><h3>Хоргын тогоо</h3>
+
+<p>Галт уулын тогтоц, үзэсгэлэнт байгаль.</p></div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Нуур">
+
+<div><h3>Увс нуур</h3>
+
+<p>Өргөн уудам нуур, байгалийн өвөрмөц тогтоц.</p></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<div class="heading">
+
+<h2>Бидний тухай</h2>
+
+</div>
+
+<p>
+
+MONGOLIA TRAVEL нь Монгол орны үзэсгэлэнт газрууд,
+
+түүх соёл, аялал жуулчлалын мэдээллийг нэг дор хүргэх
+
+зорилготой аяллын вэбсайт юм. Бид эх орныхоо байгалийн
+
+үзэсгэлэнг дэлхийд таниулахыг зорьдог.
+
+</p>
+
+</section>
+
+<section class="packages" id="packages">
+
+<div class="heading">
+
+<h2>Аяллын багцууд</h2>
+
+<p>Өөрт тохирох аяллаа сонгоорой.</p>
+
+</div>
+
+<div class="cards">
+
+<div class="package">
+
+<h3>🌄 Богино аялал</h3>
+
+<strong>150,000₮</strong>
+
+<p>1 өдрийн аялал</p>
+
+<p>Байгалийн үзэсгэлэнт газартай танилцах.</p>
+
+</div>
+
+<div class="package">
+
+<h3>🏕️ Стандарт аялал</h3>
+
+<strong>350,000₮</strong>
+
+<p>3 өдрийн аялал</p>
+
+<p>Байгаль, түүх соёлтой танилцах.</p>
+
+</div>
+
+<div class="package">
+
+<h3>⛰️ Тусгай аялал</h3>
+
+<strong>650,000₮</strong>
+
+<p>5 өдрийн аялал</p>
+
+<p>Мартагдашгүй аяллын туршлага.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="booking">
+
+<div class="heading">
+
+<h2>✈️ Аялал захиалах</h2>
+
+<p>Мэдээллээ бөглөөд аяллаа төлөвлөөрэй.</p>
+
+</div>
+
+<form id="travelForm">
+
+<label>Нэр</label>
+
+<input type="text" id="name" placeholder="Нэрээ бичнэ үү" required>
+
+<label>И-мэйл</label>
+
+<input type="email" id="email" placeholder="И-мэйл хаяг" required>
+
+<label>Аялах газар</label>
+
+<select id="place" required>
+
+<option value="">Газар сонгох</option>
+
+<option>Говийн элсэн манхан</option>
+
+<option>Алтай Таван Богд</option>
+
+<option>Хөвсгөл нуур</option>
+
+<option>Тэрэлж</option>
+
+<option>Хоргын тогоо</option>
+
+<option>Увс нуур</option>
+
+</select>
+
+<label>Аялах өдөр</label>
+
+<input type="date" id="date" required>
+
+<label>Нэмэлт мэдээлэл</label>
+
+<textarea id="message" rows="4" placeholder="Санал хүсэлт..."></textarea>
+
+<button class="btn" type="submit">Захиалга илгээх</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h2>🇲🇳 MONGOLIA TRAVEL</h2>
+
+<p>Монгол орноороо аялж, эх орноо нээцгээе!</p>
+
+<p>© 2026 Mongolia Travel. Бүх эрх хуулиар хамгаалагдсан.</p>
+
+</footer>
+
+<script>
+
+document.getElementById("travelForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Баярлалаа! Таны аяллын мэдээллийг хүлээн авлаа.");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+
+</html>
